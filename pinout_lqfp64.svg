@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="920" viewBox="0 0 1000 920" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="300" y="260" width="400" height="400" rx="6" fill="#2b2b2b"/>
+<circle cx="322" cy="282" r="7" fill="#555"/>
+<text x="500" y="440" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold">R7FA4M1AB3CFM</text>
+<text x="500" y="468" fill="#ccc" font-size="15" text-anchor="middle">LQFP-64, top view</text>
+<text x="500" y="492" fill="#ccc" font-size="13" text-anchor="middle">Open RA4M1 Core · board RA4M1AB3CFM</text>
+<text x="500" y="40" font-size="22" text-anchor="middle" font-weight="bold">RA4M1AB3CFM (LQFP-64) — pin map</text>
+<rect x="286" y="290.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="299.0" font-size="10" fill="#fff">1</text>
+<rect x="188" y="286.0" width="94" height="18" rx="3" fill="#d9822b"/>
+<text x="235" y="299.0" font-size="11" fill="#fff" text-anchor="middle">P400 · 35</text>
+<rect x="286" y="312.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="321.0" font-size="10" fill="#fff">2</text>
+<rect x="188" y="308.0" width="94" height="18" rx="3" fill="#d9822b"/>
+<text x="235" y="321.0" font-size="11" fill="#fff" text-anchor="middle">P401 · 36</text>
+<rect x="286" y="334.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="343.0" font-size="10" fill="#fff">3</text>
+<rect x="188" y="330.0" width="94" height="18" rx="3" fill="#d9822b"/>
+<text x="235" y="343.0" font-size="11" fill="#fff" text-anchor="middle">P402 · 37</text>
+<rect x="286" y="356.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="365.0" font-size="10" fill="#fff">4</text>
+<rect x="188" y="352.0" width="94" height="18" rx="3" fill="#9e9e9e"/>
+<text x="235" y="365.0" font-size="11" fill="#fff" text-anchor="middle">VBATT</text>
+<rect x="286" y="378.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="387.0" font-size="10" fill="#fff">5</text>
+<rect x="188" y="374.0" width="94" height="18" rx="3" fill="#9e9e9e"/>
+<text x="235" y="387.0" font-size="11" fill="#fff" text-anchor="middle">VCL</text>
+<rect x="286" y="400.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="409.0" font-size="10" fill="#fff">6</text>
+<rect x="188" y="396.0" width="94" height="18" rx="3" fill="#8e6bbf"/>
+<text x="235" y="409.0" font-size="11" fill="#fff" text-anchor="middle">P215 · 47</text>
+<rect x="286" y="422.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="431.0" font-size="10" fill="#fff">7</text>
+<rect x="188" y="418.0" width="94" height="18" rx="3" fill="#8e6bbf"/>
+<text x="235" y="431.0" font-size="11" fill="#fff" text-anchor="middle">P214 · 46</text>
+<rect x="286" y="444.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="453.0" font-size="10" fill="#fff">8</text>
+<rect x="188" y="440.0" width="94" height="18" rx="3" fill="#9e9e9e"/>
+<text x="235" y="453.0" font-size="11" fill="#fff" text-anchor="middle">VSS</text>
+<rect x="286" y="466.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="475.0" font-size="10" fill="#fff">9</text>
+<rect x="188" y="462.0" width="94" height="18" rx="3" fill="#8e6bbf"/>
+<text x="235" y="475.0" font-size="11" fill="#fff" text-anchor="middle">P213 · 45</text>
+<rect x="286" y="488.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="497.0" font-size="10" fill="#fff">10</text>
+<rect x="188" y="484.0" width="94" height="18" rx="3" fill="#8e6bbf"/>
+<text x="235" y="497.0" font-size="11" fill="#fff" text-anchor="middle">P212 · 44</text>
+<rect x="286" y="510.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="519.0" font-size="10" fill="#fff">11</text>
+<rect x="188" y="506.0" width="94" height="18" rx="3" fill="#9e9e9e"/>
+<text x="235" y="519.0" font-size="11" fill="#fff" text-anchor="middle">VCC</text>
+<rect x="286" y="532.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="541.0" font-size="10" fill="#fff">12</text>
+<rect x="188" y="528.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="235" y="541.0" font-size="11" fill="#fff" text-anchor="middle">P411 · 41</text>
+<rect x="286" y="554.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="563.0" font-size="10" fill="#fff">13</text>
+<rect x="188" y="550.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="235" y="563.0" font-size="11" fill="#fff" text-anchor="middle">P410 · 40</text>
+<rect x="286" y="576.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="585.0" font-size="10" fill="#fff">14</text>
+<rect x="188" y="572.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="235" y="585.0" font-size="11" fill="#fff" text-anchor="middle">P409 · 39</text>
+<rect x="286" y="598.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="607.0" font-size="10" fill="#fff">15</text>
+<rect x="188" y="594.0" width="94" height="18" rx="3" fill="#d9822b"/>
+<text x="235" y="607.0" font-size="11" fill="#fff" text-anchor="middle">P408 · 38</text>
+<rect x="286" y="620.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="306" y="629.0" font-size="10" fill="#fff">16</text>
+<rect x="188" y="616.0" width="94" height="18" rx="3" fill="#d9822b"/>
+<text x="235" y="629.0" font-size="11" fill="#fff" text-anchor="middle">P407 · 48</text>
+<rect x="330.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="335.0" y="654" font-size="10" fill="#fff" text-anchor="middle">17</text>
+<g transform="translate(335.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#9e9e9e"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">VSS_USB</text></g>
+<rect x="352.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="357.0" y="654" font-size="10" fill="#fff" text-anchor="middle">18</text>
+<g transform="translate(357.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#8e6bbf"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P915 · USB_DM</text></g>
+<rect x="374.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="379.0" y="654" font-size="10" fill="#fff" text-anchor="middle">19</text>
+<g transform="translate(379.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#8e6bbf"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P914 · USB_DP</text></g>
+<rect x="396.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="401.0" y="654" font-size="10" fill="#fff" text-anchor="middle">20</text>
+<g transform="translate(401.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#9e9e9e"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">VCC_USB</text></g>
+<rect x="418.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="423.0" y="654" font-size="10" fill="#fff" text-anchor="middle">21</text>
+<g transform="translate(423.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#9e9e9e"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">VCC_USB_LDO</text></g>
+<rect x="440.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="445.0" y="654" font-size="10" fill="#fff" text-anchor="middle">22</text>
+<g transform="translate(445.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#d9822b"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P206 · 34</text></g>
+<rect x="462.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="467.0" y="654" font-size="10" fill="#fff" text-anchor="middle">23</text>
+<g transform="translate(467.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#d9822b"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P205 · 33</text></g>
+<rect x="484.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="489.0" y="654" font-size="10" fill="#fff" text-anchor="middle">24</text>
+<g transform="translate(489.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#3b6fb6"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P204 · 32</text></g>
+<rect x="506.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="511.0" y="654" font-size="10" fill="#fff" text-anchor="middle">25</text>
+<g transform="translate(511.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#9e9e9e"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">RES</text></g>
+<rect x="528.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="533.0" y="654" font-size="10" fill="#fff" text-anchor="middle">26</text>
+<g transform="translate(533.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#8e6bbf"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P201 · MD</text></g>
+<rect x="550.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="555.0" y="654" font-size="10" fill="#fff" text-anchor="middle">27</text>
+<g transform="translate(555.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#8e6bbf"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P200 · 43</text></g>
+<rect x="572.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="577.0" y="654" font-size="10" fill="#fff" text-anchor="middle">28</text>
+<g transform="translate(577.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#3b6fb6"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P304 · D8</text></g>
+<rect x="594.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="599.0" y="654" font-size="10" fill="#fff" text-anchor="middle">29</text>
+<g transform="translate(599.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#3b6fb6"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P303 · D9</text></g>
+<rect x="616.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="621.0" y="654" font-size="10" fill="#fff" text-anchor="middle">30</text>
+<g transform="translate(621.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#3b6fb6"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P302 · D1</text></g>
+<rect x="638.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="643.0" y="654" font-size="10" fill="#fff" text-anchor="middle">31</text>
+<g transform="translate(643.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#3b6fb6"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P301 · D0</text></g>
+<rect x="660.0" y="660" width="10" height="14" fill="#c0c0c0"/>
+<text x="665.0" y="654" font-size="10" fill="#fff" text-anchor="middle">32</text>
+<g transform="translate(665.0,678) rotate(90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#8e6bbf"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P300 · 26</text></g>
+<rect x="700" y="620.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="629.0" font-size="10" fill="#fff" text-anchor="end">33</text>
+<rect x="718" y="616.0" width="94" height="18" rx="3" fill="#8e6bbf"/>
+<text x="765" y="629.0" font-size="11" fill="#fff" text-anchor="middle">P108 · 25</text>
+<rect x="700" y="598.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="607.0" font-size="10" fill="#fff" text-anchor="end">34</text>
+<rect x="718" y="594.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="607.0" font-size="11" fill="#fff" text-anchor="middle">P109 · D11</text>
+<rect x="700" y="576.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="585.0" font-size="10" fill="#fff" text-anchor="end">35</text>
+<rect x="718" y="572.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="585.0" font-size="11" fill="#fff" text-anchor="middle">P110 · D12</text>
+<rect x="700" y="554.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="563.0" font-size="10" fill="#fff" text-anchor="end">36</text>
+<rect x="718" y="550.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="563.0" font-size="11" fill="#fff" text-anchor="middle">P111 · D13</text>
+<rect x="700" y="532.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="541.0" font-size="10" fill="#fff" text-anchor="end">37</text>
+<rect x="718" y="528.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="541.0" font-size="11" fill="#fff" text-anchor="middle">P112 · D10</text>
+<rect x="700" y="510.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="519.0" font-size="10" fill="#fff" text-anchor="end">38</text>
+<rect x="718" y="506.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="519.0" font-size="11" fill="#fff" text-anchor="middle">P113 · 31</text>
+<rect x="700" y="488.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="497.0" font-size="10" fill="#fff" text-anchor="end">39</text>
+<rect x="718" y="484.0" width="94" height="18" rx="3" fill="#9e9e9e"/>
+<text x="765" y="497.0" font-size="11" fill="#fff" text-anchor="middle">VCC</text>
+<rect x="700" y="466.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="475.0" font-size="10" fill="#fff" text-anchor="end">40</text>
+<rect x="718" y="462.0" width="94" height="18" rx="3" fill="#9e9e9e"/>
+<text x="765" y="475.0" font-size="11" fill="#fff" text-anchor="middle">VSS</text>
+<rect x="700" y="444.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="453.0" font-size="10" fill="#fff" text-anchor="end">41</text>
+<rect x="718" y="440.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="453.0" font-size="11" fill="#fff" text-anchor="middle">P107 · D7</text>
+<rect x="700" y="422.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="431.0" font-size="10" fill="#fff" text-anchor="end">42</text>
+<rect x="718" y="418.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="431.0" font-size="11" fill="#fff" text-anchor="middle">P106 · D6</text>
+<rect x="700" y="400.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="409.0" font-size="10" fill="#fff" text-anchor="end">43</text>
+<rect x="718" y="396.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="409.0" font-size="11" fill="#fff" text-anchor="middle">P105 · D2</text>
+<rect x="700" y="378.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="387.0" font-size="10" fill="#fff" text-anchor="end">44</text>
+<rect x="718" y="374.0" width="94" height="18" rx="3" fill="#3b6fb6"/>
+<text x="765" y="387.0" font-size="11" fill="#fff" text-anchor="middle">P104 · D3</text>
+<rect x="700" y="356.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="365.0" font-size="10" fill="#fff" text-anchor="end">45</text>
+<rect x="718" y="352.0" width="94" height="18" rx="3" fill="#2e8b57"/>
+<text x="765" y="365.0" font-size="11" fill="#fff" text-anchor="middle">P103 · D4</text>
+<rect x="700" y="334.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="343.0" font-size="10" fill="#fff" text-anchor="end">46</text>
+<rect x="718" y="330.0" width="94" height="18" rx="3" fill="#2e8b57"/>
+<text x="765" y="343.0" font-size="11" fill="#fff" text-anchor="middle">P102 · D5</text>
+<rect x="700" y="312.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="321.0" font-size="10" fill="#fff" text-anchor="end">47</text>
+<rect x="718" y="308.0" width="94" height="18" rx="3" fill="#2e8b57"/>
+<text x="765" y="321.0" font-size="11" fill="#fff" text-anchor="middle">P101 · A4</text>
+<rect x="700" y="290.0" width="14" height="10" fill="#c0c0c0"/>
+<text x="694" y="299.0" font-size="10" fill="#fff" text-anchor="end">48</text>
+<rect x="718" y="286.0" width="94" height="18" rx="3" fill="#2e8b57"/>
+<text x="765" y="299.0" font-size="11" fill="#fff" text-anchor="middle">P100 · A5</text>
+<rect x="660.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="665.0" y="274" font-size="10" fill="#fff" text-anchor="middle">49</text>
+<g transform="translate(665.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P500 · A13</text></g>
+<rect x="638.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="643.0" y="274" font-size="10" fill="#fff" text-anchor="middle">50</text>
+<g transform="translate(643.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P501 · A14</text></g>
+<rect x="616.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="621.0" y="274" font-size="10" fill="#fff" text-anchor="middle">51</text>
+<g transform="translate(621.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P502 · A15</text></g>
+<rect x="594.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="599.0" y="274" font-size="10" fill="#fff" text-anchor="middle">52</text>
+<g transform="translate(599.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P015 · A12</text></g>
+<rect x="572.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="577.0" y="274" font-size="10" fill="#fff" text-anchor="middle">53</text>
+<g transform="translate(577.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P014 · A0</text></g>
+<rect x="550.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="555.0" y="274" font-size="10" fill="#fff" text-anchor="middle">54</text>
+<g transform="translate(555.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P013 · A11</text></g>
+<rect x="528.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="533.0" y="274" font-size="10" fill="#fff" text-anchor="middle">55</text>
+<g transform="translate(533.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P012 · A10</text></g>
+<rect x="506.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="511.0" y="274" font-size="10" fill="#fff" text-anchor="middle">56</text>
+<g transform="translate(511.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#9e9e9e"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">AVCC0</text></g>
+<rect x="484.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="489.0" y="274" font-size="10" fill="#fff" text-anchor="middle">57</text>
+<g transform="translate(489.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#9e9e9e"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">AVSS0</text></g>
+<rect x="462.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="467.0" y="274" font-size="10" fill="#fff" text-anchor="middle">58</text>
+<g transform="translate(467.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P011 · A9</text></g>
+<rect x="440.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="445.0" y="274" font-size="10" fill="#fff" text-anchor="middle">59</text>
+<g transform="translate(445.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P010 · A8</text></g>
+<rect x="418.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="423.0" y="274" font-size="10" fill="#fff" text-anchor="middle">60</text>
+<g transform="translate(423.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P004 · A6</text></g>
+<rect x="396.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="401.0" y="274" font-size="10" fill="#fff" text-anchor="middle">61</text>
+<g transform="translate(401.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P003 · A7</text></g>
+<rect x="374.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="379.0" y="274" font-size="10" fill="#fff" text-anchor="middle">62</text>
+<g transform="translate(379.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P002 · A3</text></g>
+<rect x="352.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="357.0" y="274" font-size="10" fill="#fff" text-anchor="middle">63</text>
+<g transform="translate(357.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P001 · A2</text></g>
+<rect x="330.0" y="246" width="10" height="14" fill="#c0c0c0"/>
+<text x="335.0" y="274" font-size="10" fill="#fff" text-anchor="middle">64</text>
+<g transform="translate(335.0,242) rotate(-90)"><rect x="0" y="-9" width="94" height="18" rx="3" fill="#2e8b57"/><text x="47" y="4" font-size="11" fill="#fff" text-anchor="middle">P000 · A1</text></g>
+<rect x="60" y="808" width="18" height="14" rx="2" fill="#3b6fb6"/>
+<text x="86" y="820" font-size="13">GPIO (Arduino name or index)</text>
+<rect x="60" y="832" width="18" height="14" rx="2" fill="#2e8b57"/>
+<text x="86" y="844" font-size="13">has an analog function (ADC/DAC/comparator/op-amp)</text>
+<rect x="60" y="856" width="18" height="14" rx="2" fill="#d9822b"/>
+<text x="86" y="868" font-size="13">5 V tolerant: up to 5.8 V even with VCC below 5 V</text>
+<rect x="560" y="808" width="18" height="14" rx="2" fill="#8e6bbf"/>
+<text x="586" y="820" font-size="13">system pin (debug, clock, boot, USB, NMI)</text>
+<rect x="560" y="832" width="18" height="14" rx="2" fill="#9e9e9e"/>
+<text x="586" y="844" font-size="13">power / reset</text>
+<text x="500" y="905" font-size="11" fill="#555" text-anchor="middle">Label: port · Arduino name (or index; every pin is also IO_Pxxx). Source: TRM R01UH0887EJ0110 Rev.1.10 Tables 19.3, 19.5–19.17; DS R01DS0355EJ0110 §1.7.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmYWFmMTA1Ny1kMmQ3LTRhMWQtYjViYy04Y2FiMTc2YzFkOTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGyEDWcsCDyaCdLrUx6eYGIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYTJlMTBlYy1lNGQ5LTRkYjUtYjcwOC02YWQ5YzFkZmE0MTVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDOov7L5tsdz7VexW9JA6PAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg0oQaOBwcQbskwFWCtH+GWaAw9SWkld2r5EEK1q0hD6qkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB9H/8c9DqMROo49fObEB8IAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILQQxsVCbDmWIs1VeIYgp6L5njcTpauREKT1z4TS52A7ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVcNZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZhYWYxMDU3LWQyZDctNGExZC1iNWJjLThjYWIxNzZjMWQ5Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMwYTE3MjNmLWRkN2EtNGFiNi04YzkwLTI3MjQzZGM1Yzg3ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDShBo4HBxBuyTAVYK0f4ZZoDD1JaSV3avkQQrWrSEPqqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9lwQPcqI8vGImNP9aEkIw8OV1inLCFfUi/09REgLBHuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghtSD6nbmwx0WSwDbMybU18t8MiHGJELPEsF7+M70YVB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOUU3WIroPzFeK2cXf2CpJTQMY6kgmTz/Fccjmi+6O5BYtMyX+BcZvuShzmrx+Dvcnia92EWfT91Ldi3tZuio08=</c2pa:manifest></metadata></svg>

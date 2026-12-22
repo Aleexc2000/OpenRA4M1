@@ -1,0 +1,61 @@
+{
+  "packages": [
+    {
+      "name": "OpenRA4M1",
+      "maintainer": "Aleexc2000",
+      "websiteURL": "https://github.com/Aleexc2000/OpenRA4M1",
+      "help": {
+        "online": "https://github.com/Aleexc2000/OpenRA4M1#readme"
+      },
+      "platforms": [
+        {
+          "name": "Open RA4M1 Core",
+          "architecture": "renesas_uno",
+          "version": "1.0.0",
+          "category": "Contributed",
+          "url": "https://github.com/Aleexc2000/OpenRA4M1/releases/download/v1.0.0/OpenRA4M1-renesas_uno-1.0.0.zip",
+          "archiveFileName": "OpenRA4M1-renesas_uno-1.0.0.zip",
+          "checksum": "SHA-256:2197522696e021798d7a7eeee528b441ca3253b3c23d4de48cffe67a4218016e",
+          "size": "9137021",
+          "help": {
+            "online": "https://github.com/Aleexc2000/OpenRA4M1/issues"
+          },
+          "boards": [
+            {
+              "name": "RA4M1AB3CFM (LQFP-64)"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "openocd",
+              "version": "0.11.0-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "arm-none-eabi-gcc",
+              "version": "7-2017q4"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino5"
+            }
+          ],
+          "discoveryDependencies": [
+            {
+              "packager": "builtin",
+              "name": "dfu-discovery"
+            }
+          ]
+        }
+      ],
+      "tools": []
+    }
+  ]
+}
