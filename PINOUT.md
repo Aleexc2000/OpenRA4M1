@@ -1,6 +1,6 @@
-# Open RA4M1 Core — Pinout of the RA4M1AB3CFM (LQFP-64)
+# OpenRA4M1 Core — Pinout of the RA4M1AB3CFM (LQFP-64)
 
-Pin map of the **R7FA4M1AB3CFM** (64-pin LQFP, package PLQP0064KB-C) as seen by the board **RA4M1AB3CFM (LQFP-64)** of the Open RA4M1 Core. It describes the chip, not a particular board; the board tables at the end show where the pins are on the UNO R4 Minima and on the WeAct RA4M1 Core V1.0.
+Pin map of the **R7FA4M1AB3CFM** (64-pin LQFP, package PLQP0064KB-C) as seen by the board **RA4M1AB3CFM (LQFP-64)** of the OpenRA4M1 Core. It describes the chip, not a particular board; the board tables at the end show where the pins are on the UNO R4 Minima and on the WeAct RA4M1 Core V1.0.
 
 ## How to read this document
 

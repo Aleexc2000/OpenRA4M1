@@ -1,10 +1,10 @@
-# Open RA4M1 Core
+# OpenRA4M1 Core
 
 **Arduino core for the whole Renesas RA4M1 (R7FA4M1AB3CFM, 64-pin LQFP): all 49 I/O pins, more serial ports, I²C and SPI, clock options and ten peripheral libraries.**
 
 Version 1.0.0 · maintained by Aleexc2000 · MIT licence · based on ArduinoCore-renesas 1.6.0
 
-> Open RA4M1 Core is an independent project. It is not made, endorsed or supported by Arduino. "Arduino" and "UNO" are trademarks of Arduino SA and are used here only to say which boards and software this core is compatible with.
+> OpenRA4M1 Core is an independent project. It is not made, endorsed or supported by Arduino. "Arduino" and "UNO" are trademarks of Arduino SA and are used here only to say which boards and software this core is compatible with.
 
 ## Contents
 
@@ -40,7 +40,7 @@ A mark at the end of a paragraph or list item applies to the whole paragraph or 
 
 ## 1. What it is
 
-The UNO R4 Minima and the UNO R4 WiFi use the Renesas RA4M1 microcontroller in a 64-pin package, but the official core's UNO R4 Minima board gives access to only part of it: 27 pin indices (20 of them with a D/A name), one hardware serial port, one I²C, one SPI. Open RA4M1 Core is a copy of the official core (ArduinoCore-renesas 1.6.0, architecture `renesas_uno`) with one extra board, **RA4M1AB3CFM (LQFP-64)**, that exposes the whole chip.
+The UNO R4 Minima and the UNO R4 WiFi use the Renesas RA4M1 microcontroller in a 64-pin package, but the official core's UNO R4 Minima board gives access to only part of it: 27 pin indices (20 of them with a D/A name), one hardware serial port, one I²C, one SPI. OpenRA4M1 Core is a copy of the official core (ArduinoCore-renesas 1.6.0, architecture `renesas_uno`) with one extra board, **RA4M1AB3CFM (LQFP-64)**, that exposes the whole chip.
 
 It describes **the chip, not a particular board**. Any board with the R7FA4M1AB3CFM and the Arduino DFU bootloader can use it: the UNO R4 Minima, the WeAct RA4M1 Core, or your own design.
 
@@ -67,10 +67,10 @@ It describes **the chip, not a particular board**. Any board with the R7FA4M1AB3
    https://raw.githubusercontent.com/Aleexc2000/OpenRA4M1/main/package_OpenRA4M1_index.json
    ```
 
-2. **Tools → Board → Boards Manager**, search **Open RA4M1 Core**, click **Install**. The compiler and upload tools are the same as the official core's and are downloaded from Arduino's own index: GCC 7-2017q4, dfu-util 0.11.0-arduino5, OpenOCD 0.11.0-arduino2, bossac 1.9.1-arduino5. (SPEC)
-3. **Tools → Board → Open RA4M1 Core → RA4M1AB3CFM (LQFP-64)**.
+2. **Tools → Board → Boards Manager**, search **OpenRA4M1 Core**, click **Install**. The compiler and upload tools are the same as the official core's and are downloaded from Arduino's own index: GCC 7-2017q4, dfu-util 0.11.0-arduino5, OpenOCD 0.11.0-arduino2, bossac 1.9.1-arduino5. (SPEC)
+3. **Tools → Board → OpenRA4M1 Core → RA4M1AB3CFM (LQFP-64)**.
 
-Open RA4M1 Core can be installed next to the official "Arduino UNO R4 Boards": they use different folders. (SPEC)
+OpenRA4M1 Core can be installed next to the official "Arduino UNO R4 Boards": they use different folders. (SPEC)
 
 ### 2.2 arduino-cli
 
@@ -760,4 +760,4 @@ The files written for this project (variant, libraries, scripts, documentation) 
 
 Derived from **ArduinoCore-renesas 1.6.0** (github.com/arduino/ArduinoCore-renesas, tag 1.6.0), which includes the Renesas FSP 4.0.0. Hardware data from the Renesas RA4M1 Group User's Manual: Hardware R01UH0887EJ0110 Rev.1.10 and Datasheet R01DS0355EJ0110 Rev.1.10. Boards used for testing: Arduino UNO R4 Minima (ABX00080) and WeAct RA4M1 Core V1.0.
 
-Open RA4M1 Core is maintained by **Aleexc2000** (github.com/Aleexc2000). It is not affiliated with Arduino or Renesas.
+OpenRA4M1 Core is maintained by **Aleexc2000** (github.com/Aleexc2000). It is not affiliated with Arduino or Renesas.

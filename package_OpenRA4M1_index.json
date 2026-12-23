@@ -9,13 +9,13 @@
       },
       "platforms": [
         {
-          "name": "Open RA4M1 Core",
+          "name": "OpenRA4M1 Core",
           "architecture": "renesas_uno",
           "version": "1.0.0",
           "category": "Contributed",
           "url": "https://github.com/Aleexc2000/OpenRA4M1/releases/download/v1.0.0/OpenRA4M1-renesas_uno-1.0.0.zip",
           "archiveFileName": "OpenRA4M1-renesas_uno-1.0.0.zip",
-          "checksum": "SHA-256:2197522696e021798d7a7eeee528b441ca3253b3c23d4de48cffe67a4218016e",
+          "checksum": "SHA-256:1f33b3f42dc450bf4037ec3f26a05c3e209d321aed3fbfa992bc2312895a4dc6",
           "size": "9137021",
           "help": {
             "online": "https://github.com/Aleexc2000/OpenRA4M1/issues"
