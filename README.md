@@ -1,5 +1,7 @@
 # OpenRA4M1 Core
 
+![OpenRA4M1 Core](cover.jpg)
+
 **Arduino core for the whole Renesas RA4M1 (R7FA4M1AB3CFM, 64-pin LQFP): all 49 I/O pins, more serial ports, I²C and SPI, clock options and ten peripheral libraries.**
 
 Version 1.0.0 · maintained by Aleexc2000 · MIT licence · based on ArduinoCore-renesas 1.6.0
