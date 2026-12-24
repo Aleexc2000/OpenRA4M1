@@ -53,7 +53,7 @@ It describes **the chip, not a particular board**. Any board with the R7FA4M1AB3
 
 **What stays the same:** indices 0–26 and the names D0–D13, A0–A5 are the Minima's, with the same default Serial1, Wire, SPI and CAN pins. With every menu at its default value, every macro of the Minima's `pins_arduino.h` exists with the same value, except the USB product name (`RA4M1AB3CFM` instead of `UNO R4 Minima`). (SPEC) The examples of the official core's libraries and of 70 popular third-party libraries compile with exactly the same result as with the official UNO R4 Minima board (chapter 9). (SPEC)
 
-**Tested on:** Arduino UNO R4 Minima and WeAct RA4M1 Core V1.0, both at 5 V, with Arduino IDE 2.3.10 on Windows 11.
+**Tested on:** Arduino UNO R4 Minima and WeAct RA4M1 Core V1.0, both at 5 V, with Arduino IDE 2.3.10 and 2.3.11 on Windows 11.
 
 ---
 
@@ -67,10 +67,12 @@ It describes **the chip, not a particular board**. Any board with the R7FA4M1AB3
    https://raw.githubusercontent.com/Aleexc2000/OpenRA4M1/main/package_OpenRA4M1_index.json
    ```
 
-2. **Tools → Board → Boards Manager**, search **OpenRA4M1 Core**, click **Install**. The compiler and upload tools are the same as the official core's and are downloaded from Arduino's own index: GCC 7-2017q4, dfu-util 0.11.0-arduino5, OpenOCD 0.11.0-arduino2, bossac 1.9.1-arduino5. (SPEC)
+2. **Tools → Board → Boards Manager**, search **OpenRA4M1 Core**, click **Install**. Use the Boards Manager, not the Library Manager: their icons in the left bar look alike. The compiler and upload tools are the same as the official core's and are downloaded from Arduino's own index: GCC 7-2017q4, dfu-util 0.11.0-arduino5, OpenOCD 0.11.0-arduino2, bossac 1.9.1-arduino5. (HW)
+
+   On Windows the installation then asks twice for permission to install the USB driver (2.3): first *"Do you want to allow this app from an unknown publisher to make changes to your device?"* for `dpinst-amd64.exe`, answer **Yes**; then *"Would you like to install this device software?"* for the Arduino USB driver by **Arduino SA**, click **Install**. (HW)
 3. **Tools → Board → OpenRA4M1 Core → RA4M1AB3CFM (LQFP-64)**.
 
-OpenRA4M1 Core can be installed next to the official "Arduino UNO R4 Boards": they use different folders. (SPEC)
+OpenRA4M1 Core can be installed next to the official "Arduino UNO R4 Boards": they use different folders. (HW) The IDE may then propose either board for the same port (2.4): always choose **RA4M1AB3CFM (LQFP-64)** yourself in **Tools → Board**.
 
 ### 2.2 arduino-cli
 
@@ -85,7 +87,7 @@ The FQBN is **case-sensitive on every operating system**: always write `OpenRA4M
 
 ### 2.3 USB driver
 
-**Windows.** Uploading uses dfu-util, which on Windows needs the WinUSB driver of the official core. The package carries the same driver and installs it with `post_install.bat` (Windows "dpinst" installer). (SPEC) If the official UNO R4 core was ever installed on the PC, the driver is already there. If the upload fails with a dfu-util error and the driver is missing, run `post_install.bat` from the installed package folder:
+**Windows.** Uploading uses dfu-util, which on Windows needs the WinUSB driver of the official core. The package carries the same driver and installs it with `post_install.bat` (Windows "dpinst" installer), which the IDE runs right after installing the package (the two permission requests of 2.1). (HW) If the official UNO R4 core was ever installed on the PC, the driver is already there. If you answered No, or the upload fails with a dfu-util error and the driver is missing, run `post_install.bat` from the installed package folder:
 
 ```
 %LOCALAPPDATA%\Arduino15\packages\OpenRA4M1\hardware\renesas_uno\1.0.0\post_install.bat
@@ -151,6 +153,7 @@ void loop() {
 | Compilation stops with `#error` naming two instances | Two menu choices use the same pin or channel: change one menu (5.2) |
 | A note starting with `RA4M1:` during compilation | A menu choice took the pins of a default peripheral, which is now unusable (5.2) |
 | Nothing blinks on the WeAct | Use `IO_P012`, not `LED_BUILTIN` (3.2) |
+| After an upload the board disappears: no port, Windows does not see it | The sketch stopped before USB started, for example SoftwareSerial on a pin above 19 (4.3). Press **RESET twice quickly**: the bootloader waits for an upload, as USB 2341:0369, listed as a DFU port (for example `2-1`); select that port and upload a corrected sketch. On the WeAct no LED shows that the bootloader is waiting: check the port list. (HW) |
 | `analogRead(6)` gives strange values | It reads A13, not A6: always use the names (4.2) |
 
 ### 3.4 Chip Tour: every part of the chip in one sketch
@@ -199,7 +202,7 @@ The full map, with every function of every pin, the TRM table it comes from (Tab
 - **External interrupts:** `attachInterrupt()` works on the pins with an IRQ channel 0–14. **IRQ15 (P011, A9) cannot be used** with `attachInterrupt()`. After `detachInterrupt()`, call `pinMode(pin, INPUT)` to release the pin completely. (HW; the `detachInterrupt()` note: SPEC)
 - **Each IRQ channel serves one pin at a time**: for example D2 (P105), P206 and P400 are all IRQ0. Use `attachInterrupt()` on at most one pin per channel (PINOUT.md, section 3.7; TRM §19.2.5). (SPEC)
 - `OUTPUT_OPENDRAIN` does **not** make the pin open-drain, and `INPUT_PULLDOWN` behaves as `INPUT` (the chip has no pull-down resistors). (HW)
-- **SoftwareSerial accepts only pins 0–19** (`NUM_DIGITAL_PINS` stays 20, see 4.1): with a higher index an `assert` in the library stops the sketch at start-up. On the extra pins use the hardware ports Serial2–Serial4 (chapter 5). (SPEC; effect of the assert: UNTESTED)
+- **SoftwareSerial accepts only pins 0–19** (`NUM_DIGITAL_PINS` stays 20, see 4.1): with a higher index an `assert` in the library's constructor stops the board at start-up. With a global `SoftwareSerial` object this happens **before USB starts**: no port appears, and the board must be recovered with a double press of RESET (3.3). On the extra pins use the hardware ports Serial2–Serial4 (chapter 5). (SPEC; effect of the assert and recovery: HW)
 - `RA4M1_mappaPin(Serial)` prints which peripheral each pin is assigned to (output in Italian in version 1.0.0). (HW)
 
 ---
@@ -228,7 +231,7 @@ All options were tested on hardware except the two PLL options of the Clock menu
 
 Each option also defines a macro `RA4M1_<MENU>` with its number (for example `RA4M1_SERIAL2 == 1`), so a sketch can check which option is selected. (SPEC)
 
-In the Arduino IDE 2 the menus appear in alphabetical order of their key (HW); the clock keys start with c1–c3 so that they come first (SPEC). They appear only after the IDE has finished indexing (HW).
+In the Arduino IDE 2 the menus appear in alphabetical order of their key, so the clock menus (keys c1–c3) come first. (HW) They appear only after the IDE has finished indexing (HW).
 
 ### 5.2 Conflicts are checked when compiling
 
@@ -548,7 +551,7 @@ These behaviours belong to the official core 1.6.0 and its libraries: they are t
 
 - **After an upload the watchdog reset flag is set** (HW; probably by the bootloader): a reset-cause check sees "watchdog" after every upload. Remedy: 7.3.
 - **UNO R4 Minima:** P400 (not on its headers) is an output at power-up until the first `pinMode()`; it matters only if you solder to it. (HW)
-- **While the bootloader waits**, D13 (P111) carries a PWM signal: do not connect delicate loads to it. (HW)
+- **While the bootloader waits**, D13 (P111) carries a PWM signal: do not connect delicate loads to it. (HW) On the Minima it makes the L LED pulse; on the WeAct P111 is **P1 pin 11** and has no LED, so nothing shows that the bootloader is waiting. (HW)
 - **P407 starts as USB_VBUS** on both boards (4.3). (HW)
 - **RTC source:** changing it requires a power cycle (6.3). Reading the RTC control registers before `RTC.begin()` does not tell which source was used. (HW)
 - **SoftwareSerial** resets all ELC links (7.6). (SPEC)
